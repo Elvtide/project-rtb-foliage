@@ -8,7 +8,7 @@ The collection covers seven European landscape types with 40 XPacks: 3D trees, d
 
 ## Installation
 
-Download the XPack collection from Releases. Extract the outer distribution ZIP and copy the individual XPack ZIP files into the Race Track Builder XPacks folder. Keep each XPack ZIP intact. Reopen Race Track Builder and select the regional packs you need. Test new versions in a copy of an existing venue first.
+Download the archive you need from Releases. Extract it and copy the individual XPack ZIP files into the Race Track Builder XPacks folder. Keep each XPack ZIP intact. Reopen Race Track Builder and select the regional packs you need. Test new versions in a copy of an existing venue first.
 
 ## Deutsch
 
